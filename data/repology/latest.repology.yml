@@ -59,11 +59,11 @@
     - puppet
   visiblename: puppet
   version: 7.25.0
-  origversion: 7.25.0-1
+  origversion: 7.25.0-2
   status: outdated
   summary: System Automation and Configuration Management Software
   maintainers:
-    - i.gaptrakhmanov@rosalinux.ru
+    - a.proklov@rosa.ru
   licenses:
     - Apache Software License 2.0
   categories:
@@ -75,8 +75,8 @@
   origversion: 3.7.5-2
   status: outdated
   vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: puppet
   binnames:
     - puppet
@@ -85,6 +85,26 @@
   visiblename: puppet
   version: 5.5.22
   origversion: 5.5.22-2
+  status: outdated
+  maintainers:
+    - pkg-puppet-devel@alioth-lists.debian.net
+    - apoikos@debian.org
+    - apollock@debian.org
+    - micah@debian.org
+    - ssm@debian.org
+  categories:
+    - admin
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: puppet
+  binnames:
+    - puppet
+    - puppet-master
+    - puppet-master-passenger
+  visiblename: puppet
+  version: 5.5.22
+  origversion: 5.5.22-4
   status: outdated
   maintainers:
     - pkg-puppet-devel@alioth-lists.debian.net
@@ -173,56 +193,6 @@
   categories:
     - admin
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: puppet
-  binnames:
-    - puppet
-    - puppet-master
-    - puppet-master-passenger
-  visiblename: puppet
-  version: 5.5.22
-  origversion: 5.5.22-2
-  status: outdated
-  maintainers:
-    - pkg-puppet-devel@alioth-lists.debian.net
-    - apoikos@debian.org
-    - apollock@debian.org
-    - micah@debian.org
-    - ssm@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: fedora_39
-  subrepo: updates
-  srcname: puppet
-  binnames:
-    - puppet
-  visiblename: puppet
-  version: 8.3.1
-  origversion: 8.3.1-1.fc39
-  status: outdated
-  summary: Network tool for managing many disparate systems
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: puppet
-  binnames:
-    - puppet
-  visiblename: puppet
-  version: 8.1.0
-  origversion: 8.1.0-2.fc39
-  status: legacy
-  summary: Network tool for managing many disparate systems
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: fedora_40
   subrepo: release
   srcname: puppet
@@ -254,21 +224,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_42
-  subrepo: updates
-  srcname: puppet
-  binnames:
-    - puppet
-  visiblename: puppet
-  version: 8.10.0
-  origversion: 8.10.0-3.fc42
-  status: newest
-  summary: Network tool for managing many disparate systems
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_42
   subrepo: release
   srcname: puppet
   binnames:
@@ -277,6 +232,21 @@
   version: 8.6.0
   origversion: 8.6.0-3.fc42
   status: legacy
+  summary: Network tool for managing many disparate systems
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_42
+  subrepo: updates
+  srcname: puppet
+  binnames:
+    - puppet
+  visiblename: puppet
+  version: 8.10.0
+  origversion: 8.10.0-3.fc42
+  status: newest
   summary: Network tool for managing many disparate systems
   licenses:
     - Apache-2.0
@@ -373,22 +343,19 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: raspbian_stable
+  subrepo: main
   srcname: puppet
   binnames:
     - puppet
-    - puppet-common
     - puppet-master
     - puppet-master-passenger
-    - puppetmaster
-    - puppetmaster-passenger
   visiblename: puppet
-  version: 5.5.10
-  origversion: 5.5.10-4
+  version: 5.5.22
+  origversion: 5.5.22-4
   status: outdated
   maintainers:
-    - pkg-puppet-devel@lists.alioth.debian.org
+    - pkg-puppet-devel@alioth-lists.debian.net
     - apoikos@debian.org
     - apollock@debian.org
     - micah@debian.org
@@ -707,18 +674,6 @@
   categories:
     - System/Management
   vulnerable: true
-- repo: parabola
-  subrepo: extra
-  srcname: puppet
-  binname: puppet
-  visiblename: puppet
-  version: 8.10.0
-  origversion: 8.10.0-6
-  status: newest
-  summary: Server automation framework and application
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: pardus_21
   subrepo: main
   srcname: puppet
@@ -739,8 +694,8 @@
   categories:
     - admin
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: puppet
   binnames:
     - puppet
@@ -748,27 +703,7 @@
     - puppet-master-passenger
   visiblename: puppet
   version: 5.5.22
-  origversion: 5.5.22-4
-  status: outdated
-  maintainers:
-    - pkg-puppet-devel@alioth-lists.debian.net
-    - apoikos@debian.org
-    - apollock@debian.org
-    - micah@debian.org
-    - ssm@debian.org
-  categories:
-    - admin
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: puppet
-  binnames:
-    - puppet
-    - puppet-master
-    - puppet-master-passenger
-  visiblename: puppet
-  version: 5.5.22
-  origversion: 5.5.22-4
+  origversion: 5.5.22-2
   status: outdated
   maintainers:
     - pkg-puppet-devel@alioth-lists.debian.net
@@ -806,11 +741,11 @@
     - puppet
   visiblename: puppet
   version: 8.10.0
-  origversion: 8.10.0-2
+  origversion: 8.10.0-4
   status: newest
   summary: System Automation and Configuration Management Software
   maintainers:
-    - i.gaptrakhmanov@rosa.ru
+    - a.proklov@rosa.ru
   licenses:
     - Apache Software License 2.0
   categories:
